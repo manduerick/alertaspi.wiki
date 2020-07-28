@@ -1,11 +1,11 @@
-## Sobre os Grupos de Usuários
-
+## Entenda
 Grupos de usuários, são utilizados para definir os níveis de acesso dos usuários a plataforma.
 
-É possível criar inúmeros grupos que posteriormente serão utilizados para definir seu acesso aos conteudos da plataforma, tais como indicadores, alertas de risco, busca de pessoas, administração da plataforma, registro de novos usuários, importação de dados, entre outras.
+É possível criar inúmeros grupos que posteriormente serão utilizados para definir seu acesso aos conteúdos da plataforma, tais como indicadores, alertas de risco, busca de pessoas, administração da plataforma, registro de novos usuários, importação de dados, entre outras.
 
 Essa administração é feita em:
 
+![](#)
 
 Para inserir um novo grupo de usuário clique em novo:
 
