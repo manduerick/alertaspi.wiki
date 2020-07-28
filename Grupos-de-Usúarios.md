@@ -5,24 +5,27 @@ Grupos de usuários, são utilizados para definir os níveis de acesso dos usuá
 
 Essa administração é feita em:
 
-![](#)
+![](http://urbimatica.com.br/github/imagens/grupos_caminho.jpg)
 
 Para inserir um novo grupo de usuário clique em novo:
 
-![](#)
+![](http://urbimatica.com.br/github/imagens/grupos_adicionar.jpg)
 
-### Dados do formulário de Alertas
+### Dados do formulário de Grupos
 
 1. Inserir um nome ao grupo de usuário.
+
+![](http://urbimatica.com.br/github/imagens/grupos_campos.jpg)
+
 2. Conceder a permissão ao grupo em relação ao acesso a telas e elementos que compõem a plataforma.
 
-![](#)
-
-![](#)
+![](http://urbimatica.com.br/github/imagens/grupos_permissoes.jpg)
 
 ### Salvando
 
 Preencha todos os campos e clique em salvar
+
+![](http://urbimatica.com.br/github/imagens/grupos_salvar.jpg)
 
 ### Notas
 
