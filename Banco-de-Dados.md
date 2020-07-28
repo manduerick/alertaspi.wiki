@@ -4,6 +4,7 @@ A Base de Dados contém tabelas que são necessárias para o armazenamento e pro
 
 A seguir tem as tabelas fixas e temporárias e o que armazena cada uma dela:
 
-![](http://urbimatica.com.br/github/imagens/tabelas.png)
+![](http://urbimatica.com.br/github/imagens/tabelas_padrao.png)
+![](http://urbimatica.com.br/github/imagens/tabelas_temp.png)
 
 
