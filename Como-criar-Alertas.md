@@ -17,6 +17,8 @@ Clique em "Criar Novo Alerta":
 7. Status do processo de atendimento.
 8. Preenchimento automático da data da criação dos alertas.
 
+![](#)
+
 ### Salvando
 
 Preencha todos os campos e clique em "Salvar":
