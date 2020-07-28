@@ -1,7 +1,8 @@
 ## Sobre os Alertas
 
-Alerta é a identificação de indivíduos dentro de condições específicas, considerando seus atributos como PESSOA e/ou ATIVIDADES registradas ou não.
-Entenda:
+Alerta é a identificação de indivíduos dentro de condições específicas, considerando seus atributos como Pessoas e/ou Atividades registradas ou não.
+
+### Entenda:
 
 1. Todos os alertas identificados são registrados na tabela `pessoas_alertas`.
 
