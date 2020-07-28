@@ -4,4 +4,6 @@ A Base de Dados contém tabelas que são necessárias para o armazenamento e pro
 
 A seguir tem as tabelas fixas e temporárias e o que armazena cada uma dela:
 
+![](#)
+
 
