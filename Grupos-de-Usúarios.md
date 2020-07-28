@@ -16,6 +16,10 @@ Para inserir um novo grupo de usuário clique em novo:
 1. Inserir um nome ao grupo de usuário.
 2. Conceder a permissão ao grupo em relação ao acesso a telas e elementos que compõem a plataforma.
 
+![](#)
+
+![](#)
+
 ### Salvando
 
 Preencha todos os campos e clique em salvar
