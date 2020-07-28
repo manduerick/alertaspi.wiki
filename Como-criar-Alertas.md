@@ -4,7 +4,7 @@ Quando se tem a necessidade de adicionar uma alerta, pode-se criar um manualment
 
 Clique em "Criar Novo Alerta":
 
-![](#)
+![](http://urbimatica.com.br/github/imagens/alertas_caminho.jpg)
 
 ### Dados do formulário de Alertas
 
@@ -17,10 +17,12 @@ Clique em "Criar Novo Alerta":
 7. Status do processo de atendimento.
 8. Preenchimento automático da data da criação dos alertas.
 
-![](#)
+![](http://urbimatica.com.br/github/imagens/alertas_campos.jpg)
 
 ### Salvando
 
 Preencha todos os campos e clique em "Salvar":
+
+![](http://urbimatica.com.br/github/imagens/alertas_salvar.jpg)
 
 ![](#)
