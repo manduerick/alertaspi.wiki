@@ -30,9 +30,13 @@ Todas as ações de Cadastro ou Alteração de usuário direcionam para a tela a
 4. Caso tenha criado "Grupos de usuários", atribui a qual grupo este cadastro pertence (um ou mais), através dessa relação os níveis de acesso as paginas 5. serão herdados dos parâmetros cadastrados no(s) "Grupo(s)".
 6. Campo utilizado para definir nível de acesso do usuário a paginas especificas, independente da regra de grupos. Selecione uma ou mais paginas através da lista suspensa e adicione.
 
+![](#)
+
 ### Salvando
 
 Ao final do preenchimento dos campos clique em Salvar.
+
+![](#)
 
 ### Dicas
 
