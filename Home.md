@@ -4,8 +4,8 @@ A tela inicial é a tela principal do sistema, mostra os dashboard de acordo com
 
 Está disponível em:
 
-![](http://urbimatica.com.br/github/imagens/home.jpg)
+![](https://github.com/manduerick/alertaspi/blob/master/wiki-images/home.jpg?raw=true)
 
 ### Dashboards disponíveis:
 
-![](http://urbimatica.com.br/github/imagens/dashboards.jpg)
+![](https://github.com/manduerick/alertaspi/blob/master/wiki-images/dash-02.jpg?raw=true)
