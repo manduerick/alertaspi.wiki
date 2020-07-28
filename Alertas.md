@@ -1,1 +1,26 @@
-## Título
+## Sobre os Alertas
+
+Alerta é a identificação de indivíduos dentro de condições específicas, considerando seus atributos como PESSOA e/ou ATIVIDADES registradas ou não.
+Entenda:
+
+Todos os alertas identificados são registrados na tabela `pessoas_alertas`.
+
+1. As ações dos usuários relacionadas a um alerta já identificado são registrados na tabela  `pessoas_alertas_acoes`.
+
+2. Um alerta pode ser gerado de forma automática, a partir do import de atividades ou manualmente pelo usuário na própria interface.
+
+3. Cada tipo de alerta deve receber um nome único.Este alerta tipo de alerta terá uma view com seu nome, a qual deverá descrever a condição para identificação dos indivíduos.
+
+4. As views dos alertas sempre terão como parâmetro registros feitos nas tabelas pessoas e fatos, eventualmente outras tabelas serão consultadas, entretanto sempre vinculadas a essas duas principais.
+
+4. A view `vw_automatico`, tem a função de disparar as views de cada alerta sempre que existir um novo import de dados referente a atividades.
+
+5. Já a view `vw_automatico_unico`, tem o papel de garantir que, caso um indivíduo já tenha sido identificado em um tipo de alerta não haja duplicidade da mesma ocorrência.
+
+6. Portanto, para criar/alterar/excluir um alerta, deve-se modificar 3 views: A view específica do alerta `(vw_nomeDoAlerta)`, `vw_automatico` e `vw_automatico_unico`.
+
+7. Por último e não menos importante, cada tipo de alerta criado deve ter ao menos uma classe, a qual servirá como caminho para apresentação dos resultados ao usuário.
+
+## Páginas Relacionadas
+
+Como criar Alertas
