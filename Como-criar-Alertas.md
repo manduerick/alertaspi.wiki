@@ -6,8 +6,6 @@ Clique em "Criar Novo Alerta":
 
 ![](#)
 
-Preencha todos os campos e clique em "Salvar":
-
 ### Dados do formulário de Alertas
 
 1. Identificador do cidadão na plataforma.
@@ -18,3 +16,7 @@ Preencha todos os campos e clique em "Salvar":
 6. Descrição completa do que foi feito no atendimento.
 7. Status do processo de atendimento.
 8. Preenchimento automático da data da criação dos alertas.
+
+### Salvando
+
+Preencha todos os campos e clique em "Salvar":
