@@ -6,6 +6,8 @@ Clique em "Criar Novo Alerta":
 
 ![](http://urbimatica.com.br/github/imagens/alertas_caminho.jpg)
 
+![](http://urbimatica.com.br/github/imagens/alertas_adicionar.jpg)
+
 ### Dados do formulário de Alertas
 
 1. Identificador do cidadão na plataforma.
