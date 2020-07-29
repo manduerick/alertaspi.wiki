@@ -24,4 +24,4 @@ Alerta é a identificação de indivíduos dentro de condições específicas, c
 
 ## Páginas Relacionadas
 
-Como criar Alertas
+[Como criar Alertas](https://github.com/manduerick/alertaspi/wiki/Como-criar-Alertas)
